@@ -1,12 +1,13 @@
 # 1ClickReport MCP Server
 
 > **Your AI marketing analyst, connected to live data.**
-> 104 MCP tools across Google Ads, Meta Ads, Facebook and Instagram organic, GA4, Search Console, Keyword Planner, Shopify, Stripe, WordPress, GitHub and ChatGPT Ads — read, analyze, manage, and monitor.
+> 116 MCP tools across Google Ads, Meta Ads, TikTok Ads, Facebook and Instagram organic, GA4, Search Console, Keyword Planner, Shopify, Stripe, WordPress, GitHub and ChatGPT Ads — read, analyze, manage, and monitor.
 
 [![MCP](https://img.shields.io/badge/MCP-1.27%2B-blue)](https://modelcontextprotocol.io)
 [![OAuth](https://img.shields.io/badge/Auth-OAuth%202.0%20%2B%20PKCE-green)](#security)
 [![Status](https://img.shields.io/badge/status-production-brightgreen)](https://mcp.1clickreport.com/mcp)
 [![Meta](https://img.shields.io/badge/Meta-Tech%20Provider%20Verified-blue)](https://developers.facebook.com)
+[![1ClickReport MCP connector](https://glama.ai/mcp/connectors/com.1clickreport.mcp/1click-report/badges/score.svg)](https://glama.ai/mcp/connectors/com.1clickreport.mcp/1click-report)
 
 **Connect to Claude in 2 minutes.** Add `https://mcp.1clickreport.com/mcp` as a custom connector → sign in with Google → ask Claude *"Where am I wasting ad spend?"*
 
@@ -24,7 +25,7 @@
 - **"Create a Meta Ads campaign targeting small business owners with a $20 daily budget"** → Claude creates campaign + ad set + ads in PAUSED state. You review in Meta Ads Manager before activating.
 - **"Compare my Google Ads vs Meta Ads ROAS last quarter"** → Cross-platform analysis with budget reallocation recommendations.
 
-**104 tools. 11 platforms. Read, analyze, manage, monitor.**
+**116 tools. 12 platforms. Read, analyze, manage, monitor.**
 
 ---
 
@@ -56,6 +57,7 @@ After OAuth, you'll land on the onboarding page. Connect one or more:
 
 - **Google Ads** — read + create and manage campaigns
 - **Meta Ads** (Facebook + Instagram) — read + create and manage campaigns
+- **TikTok Ads** — read + create and manage campaigns
 - **Google Analytics 4** — traffic, conversions, funnels
 - **Google Search Console** — organic search performance
 - **Shopify** — orders, revenue, top products
@@ -76,13 +78,13 @@ That's it. No CSVs, no dashboards, no waiting for an analyst.
 
 ---
 
-## Tools (104)
+## Tools (116)
 
 Full categorized list with descriptions: [docs/TOOLS.md](docs/TOOLS.md)
 
-104 tools across 11 platforms. The per-platform lists below cover the original 75; the 29 added since September (Facebook and Instagram organic, ChatGPT Ads, AI visibility, onboarding) are listed in [docs/TOOLS.md](docs/TOOLS.md#added-since-september-2026).
+116 tools across 12 platforms. The per-platform lists below cover the original 75; the 41 added since September (Facebook and Instagram organic, ChatGPT Ads, AI visibility, onboarding, TikTok Ads, more Meta Ads tools) are listed in [docs/TOOLS.md](docs/TOOLS.md#added-since-september-2026).
 
-**Solo ($25/mo)** — analytics across every connected platform (43 tools):
+**Solo ($25/mo) and Studio ($49/mo)** — analytics across every connected platform (43 tools):
 - Google Analytics 4: traffic, events, funnels, AI referral traffic (4)
 - Google Ads: metrics, search terms, budgets, audits, recommendations, keyword research (read subset of 23)
 - Meta Ads: ad metrics, Pages, creatives, audiences, messaging, targeting search (read subset of 18)
@@ -118,7 +120,8 @@ Full categorized list with descriptions: [docs/TOOLS.md](docs/TOOLS.md)
 | Plan | Price | What's included |
 |---|---|---|
 | **Free trial** | 3 days, no credit card | Full Team access |
-| **Solo** | $25/mo | All analytics tools across every connected platform, unlimited queries |
+| **Solo** | $25/mo | All analytics tools across every connected platform, unlimited queries, 3 accounts per platform |
+| **Studio** | $49/mo | Same as Solo, with 10 accounts per platform |
 | **Team** | $99/mo | Solo + campaign creation and management + SEO Autopilot + 24/7 AI monitoring agents |
 | **Agency** | $249/mo | Everything in Team, with more connected accounts and seats |
 
@@ -134,8 +137,8 @@ Trial users get full Team access. Legacy Pro and Premium plans are grandfathered
 | **Transport** | Streamable HTTP (primary) + SSE (legacy fallback) |
 | **Authentication** | OAuth 2.0 with PKCE |
 | **Server URL** | `https://mcp.1clickreport.com/mcp` |
-| **Tool count** | 104 |
-| **Platforms supported** | Google Ads, Meta Ads, Facebook and Instagram organic, GA4, Search Console, Google Keyword Planner, Shopify, Stripe, WordPress, GitHub, ChatGPT Ads |
+| **Tool count** | 116 |
+| **Platforms supported** | Google Ads, Meta Ads, TikTok Ads, Facebook and Instagram organic, GA4, Search Console, Google Keyword Planner, Shopify, Stripe, WordPress, GitHub, ChatGPT Ads |
 | **Verified credentials** | Meta Tech Provider, Google Ads Standard Access (writes), GA4 Data API, GSC API, Stripe API |
 
 ---

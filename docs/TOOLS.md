@@ -1,6 +1,6 @@
 # Tools Reference
 
-Complete list of the 104 MCP tools exposed by the 1ClickReport server, across 11 platforms. The first sections are the original 75; the 29 added since September 2026 are at the end.
+Complete list of the 116 MCP tools exposed by the 1ClickReport server, across 12 platforms. The first sections are the original 75; the 41 added since September 2026 are at the end.
 
 **Solo** users get every analytics tool (43 tools). **Team, Agency and trial** users also get the 32 management tools. The 13 SEO Autopilot tools sit behind their own entitlement.
 
@@ -189,6 +189,28 @@ Complete list of the 104 MCP tools exposed by the 1ClickReport server, across 11
 | `get_connect_link` | Read | Solo + | Link the user clicks to connect a data source |
 | `list_connections` | Read | Solo + | What is connected |
 | `get_publication` | Read | Solo + | State of a change queued with publish_site_change (queued, live, PR open, merged or failed) |
+
+### TikTok Ads (8)
+
+| Tool | Type | Plan | Description |
+|---|---|---|---|
+| `list_tiktok_ads_accounts` | Read | Solo + | List connected TikTok ad accounts |
+| `list_tiktok_campaigns` | Read | Solo + | List TikTok campaigns |
+| `list_tiktok_ads` | Read | Solo + | List TikTok ads |
+| `get_tiktok_ads_metrics` | Read | Solo + | TikTok Ads performance metrics |
+| `get_tiktok_build_assets` | Read | Solo + | Assets available for a new campaign |
+| `create_tiktok_campaign_full` | Write | Team / Agency | Build a full campaign, created PAUSED |
+| `create_tiktok_identity` | Write | Team / Agency | Create the identity a TikTok ad runs under |
+| `update_tiktok_entity` | Write | Team / Agency | Update a TikTok campaign, ad group or ad |
+
+### More Meta Ads tools (4)
+
+| Tool | Type | Plan | Description |
+|---|---|---|---|
+| `get_meta_activity_log` | Read | Solo + | Who changed what on a Meta ad account, and when |
+| `get_meta_ad_preview` | Read | Solo + | Preview link for a Meta ad, per placement |
+| `get_meta_pixel_health` | Read | Solo + | Whether the Meta Pixel is working: events received, counts, last fired |
+| `duplicate_meta_entity` | Write | Team / Agency | Copy a campaign, ad set or ad; the copy is created PAUSED |
 
 ---
 

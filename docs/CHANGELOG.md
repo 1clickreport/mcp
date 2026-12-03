@@ -4,6 +4,11 @@ Recent notable updates to the 1ClickReport MCP Server.
 
 ---
 
+## 2026-12-03 — v1.3.0
+
+- **116 tools across 12 platforms** (was 104 across 11). New: TikTok Ads (8) and four more Meta Ads tools (activity log, ad preview, Pixel health, duplicate). See [TOOLS.md](TOOLS.md#added-since-september-2026).
+- **Studio plan, $49/mo**: same features as Solo with 10 accounts per platform instead of 3.
+
 ## 2026-11-26 — v1.2.0
 
 - **104 tools across 11 platforms** (was 75 across 7). New: Facebook and Instagram organic (8), ChatGPT Ads (6), AI visibility (12), onboarding and publishing status (3). See [TOOLS.md](TOOLS.md#added-since-september-2026).

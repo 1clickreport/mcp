@@ -2,8 +2,8 @@
   "$schema": "https://modelcontextprotocol.io/schemas/manifest.json",
   "name": "1clickreport",
   "displayName": "1ClickReport",
-  "description": "104 MCP tools for marketing analytics, campaign management, SEO autopilot, AI visibility and 24/7 AI monitoring across Google Ads, Meta Ads, Facebook and Instagram organic, GA4, Search Console, Keyword Planner, Shopify, Stripe, WordPress, GitHub and ChatGPT Ads.",
-  "version": "1.2.0",
+  "description": "116 MCP tools for marketing analytics, campaign management, SEO autopilot, AI visibility and 24/7 AI monitoring across Google Ads, Meta Ads, TikTok Ads, Facebook and Instagram organic, GA4, Search Console, Keyword Planner, Shopify, Stripe, WordPress, GitHub and ChatGPT Ads.",
+  "version": "1.3.0",
   "homepage": "https://www.1clickreport.com",
   "repository": "https://github.com/1clickreport/mcp",
   "documentation": "https://github.com/1clickreport/mcp/blob/main/README.md",
@@ -36,6 +36,7 @@
     "search-autopilot",
     "ecommerce",
     "chatgpt-ads",
+    "tiktok-ads",
     "instagram",
     "ai-visibility",
     "aeo"
@@ -56,7 +57,12 @@
       {
         "name": "Solo",
         "price": "$25/mo",
-        "tier": "analytics across every connected platform"
+        "tier": "analytics across every connected platform, 3 accounts per platform"
+      },
+      {
+        "name": "Studio",
+        "price": "$49/mo",
+        "tier": "same as Solo, 10 accounts per platform"
       },
       {
         "name": "Team",
@@ -83,7 +89,7 @@
     "metaTechProviderVerified": true
   },
   "stats": {
-    "toolCount": 104,
-    "platformsSupported": 11
+    "toolCount": 116,
+    "platformsSupported": 12
   }
 }
